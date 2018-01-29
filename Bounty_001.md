@@ -1,5 +1,6 @@
-# Title
-Minimal Viable Plasma implementation
+# Minimal Viable Plasma implementation
+
+Create minimal working Sidechain that can be used for basic transfer transactions.
 
 ## Scope:
 - Implementation that has basic functionality as in [Spec](https://ethresear.ch/t/minimal-viable-plasma/426)
