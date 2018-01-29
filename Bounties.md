@@ -8,8 +8,8 @@
 
 ## List of Bounties:
 
-| Number           | Title                                    | Circle      | Budget      | Status   | Verifier |
-| ---------------- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
-| [1](Bounty_001)  |  Minimal Viable Plasma implementation    | R&D         | 3,000 DAI   |  draft   | |
-| [2](Bounty_002)  |  Truebit Extension of MVP                | R&D         | 4,000 DAI   |  draft   | |
-| [3](Bounty_003)  |  Upgradable PSC Token implementation     | Comm        | 1,500 DAI   |  draft   | |
+| #  | Title                                    | Circle      | Budget      | Status   | Verifier |
+| -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
+| 1  | [Minimal Viable Plasma implementation](Bounty_001)    | R&D         | 3,000 DAI   |  draft   | - |
+| 2  | [Truebit Extension of MVP](Bounty_002)                | R&D         | 4,000 DAI   |  draft   | - |
+| 3  | [Upgradable PSC Token implementation](Bounty_003)    | Comm        | 1,500 DAI   |  draft   | - |
