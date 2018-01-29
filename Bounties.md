@@ -10,6 +10,6 @@
 
 | Number                    | Title                                    | Circle      | Budget      | Status      |
 | ------------------------- | ---------------------------------------- | ----------- | ----------- | ----------- |
-| [1](Bounty_001.md)      |  Minimal Viable Plasma implementation    | R&D         | 3,000 DAI    | draft       |
+| [1](Bounty_001)      |  Minimal Viable Plasma implementation    | R&D         | 3,000 DAI    | draft       |
 | [1](PIPS/pip-003.md)      |  Truebit Extension of MVP                | R&D         | 4,000 DAI    | draft       |
 | [1](PIPS/pip-003.md)      |  Upgradable PSC Token implementation     | Comm        | 1,500 DAI    | draft       |
