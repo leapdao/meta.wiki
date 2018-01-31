@@ -12,4 +12,4 @@
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
 | 1  | [Minimal Viable Plasma implementation](Bounty_001)    | R&D         | 3,000  |  Assigned (@kosta)   | @sunify |
 | 2  | [Truebit Extension of MVP](Bounty_002)                | R&D         | 4,000  |  draft   | - |
-| 3  | [Upgradable PSC Token implementation](Bounty_003)    | Parsec        | 1,500  |  draft   | - |
+| 3  | [Upgradable PSC Token implementation](Bounty_003)    | Comm        | 1,500  |  draft   | - |
