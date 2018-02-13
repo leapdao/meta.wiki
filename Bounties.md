@@ -12,5 +12,5 @@
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
 | 1  | [Minimal Viable Plasma implementation](Bounty_001)    | R&D         | 3,000  |  Assigned (@kosta)   | @sunify |
 | 2  | [Truebit Extension of MVP](Bounty_002)                | R&D         | 4,000  |  Approved   | @sunify |
-| 3  | [Upgradable PSC Token implementation](Bounty_003)    | Comm        | 1,500  |  Assigned (@mayank)   | @johba |
+| 3  | [Upgradable PSC Token implementation](Bounty_003)    | Comm        | 1,500  |  Claimed (@mayank)   | @johba |
 | 4  | [Find a strong Partner](Bounty_004)    | Comm        | ???  |  Draft   | - |
