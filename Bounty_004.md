@@ -18,4 +18,4 @@ Once you have a candidate for becoming new advisor/partner with Parsec Labs you 
 
 ## Gain for Circle:
 * Market access
-* Visibility and credability
+* Visibility and credibility
