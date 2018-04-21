@@ -10,6 +10,10 @@ Create a node to operate a plasma chain that can be used for basic transfer tran
 - Deposit Events in PlasmaBridge create UXTO on chain
 - Withdrawals in PlasmaBridge invalidate UTXO on chain
 
+## Resources:
+- bridge contract: https://github.com/parsec-labs/plasma-contracts
+- lib implementation: https://github.com/parsec-labs/parsec-lib
+
 ## Deliverables:
 - Validator app deployed somewhere.
 - Rest API for validator.
