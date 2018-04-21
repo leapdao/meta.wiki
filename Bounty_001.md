@@ -1,20 +1,19 @@
-# Minimal Viable Plasma Implementation
+# Plasma Node Implementation
 
-Create minimal working Sidechain that can be used for basic transfer transactions.
+Create a node to operate a plasma chain that can be used for basic transfer transactions.
 
 ## Scope:
-- Implementation that has basic functionality as in [Spec](https://ethresear.ch/t/minimal-viable-plasma/426).
-- PoA validator that stores blocks and transactions in some DB.
-- Sidechain has only UTXO model.
+- Chain has only UTXO model.
 - Tx has min 1, max 2 inputs.
 - Tx has min 1, max 2 outputs.
 - Only type of transaction is UTXO spending.
+- Deposit Events in PlasmaBridge create UXTO on chain
+- Withdrawals in PlasmaBridge invalidate UTXO on chain
 
 ## Deliverables:
-- Plasma contracts with 4 function as proposed in spec.
 - Validator app deployed somewhere.
 - Rest API for validator.
 
 ## Gain for Circle:
-- Foundation of sidechain laid.
+- Foundation of Project Alice laid.
 - Understanding for fraud proofs and exits.
