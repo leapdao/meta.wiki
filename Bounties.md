@@ -10,7 +10,7 @@
 
 | #  | Title                                    | Circle      | Budget (DAI) | Status   | Verifier |
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
-| 1  | [Plasma Node Implementation](Bounty_001)    | R&D         | 3,000  |  @sunify   | @sunify |
+| 1  | [Plasma Node Implementation](Bounty_001)    | R&D         | 3,000  | Assigned(@sunify)  | @sunify |
 | 2  | [Truebit Extension of MVP](Bounty_002)                | R&D         | 4,000  |  Approved   | @sunify |
 | 3  | [Upgradable PSC Token implementation](Bounty_003)    | Comm        | 1,500  |  Claimed (@mayank)   | @johba |
 | 4  | [New Partnerships](Bounty_004)    | Comm        | 7,700  |  Approved   | @johba |
