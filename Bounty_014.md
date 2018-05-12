@@ -4,8 +4,9 @@ Plasma Paper: "A tokenized proof-of-stake chain also gives incentives for tokenh
 prove and quantify this statement
 
 ## Scope:
+- quantify plasma security vs. main chain
 - cost of attack and finality under bonding ETH
-- cost of attack and finality under bonding custome token
+- cost of attack and finality under bonding custom token
 
 ## Resources:
 - plasma paper p35: http://plasma.io/plasma.pdf
