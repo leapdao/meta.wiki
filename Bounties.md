@@ -10,11 +10,11 @@
 
 | #  | Title                                    | Circle      | Budget (DAI) | Status   | Verifier |
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
-| 1  | [Plasma Node Implementation](Bounty_001)    | R&D         | 1,360 | Assigned([@sunify](https://github.com/@sunify))  | @sunify |
+| 1  | [Plasma Node Implementation](Bounty_001)    | R&D         | 1,360 | Assigned([@sunify](https://github.com/@sunify))  | @johba |
 | 2  | [Truebit Extension of MVP](Bounty_002)                | R&D         | 0  |  pre-draft   | @sunify |
 | 3  | [Upgradable PSC Token implementation](Bounty_003)    | Comm        | 1,500  |  Claimed ( @mayank )   | @johba |
 | 4  | [New Partnerships](Bounty_004)    | Comm        | 7,700  |  Approved   | @johba |
-| 5  | [Block Submission](Bounty_005)                | R&D         | 1,200 | Approved | |
+| 5  | [Block Submission](Bounty_005)                | R&D         | 1,200 | Assigned([@sunify](https://github.com/@sunify)) | @johba |
 | 6  | [API Spec V1 for Plasma Node](Bounty_006)                | R&D    | 960 | Approved | |
 | 7  | [Complete Primitive Data Structures in Parsec Lib](Bounty_007)  | R&D   | 960 | Assigned([@troggy](https://github.com/@troggy), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
 | 8  | [Plasma exit with priority queue](Bounty_008) | R&D |  1,200 | Assigned([@Koroqe](https://github.com/@Koroqe), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
