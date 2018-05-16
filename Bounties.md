@@ -22,7 +22,7 @@
 | 10  | [Project Alice - List Transactions](Bounty_010) | R&D |  800 | Approved | |
 | 11  | [Project Alice - Create, Sign, and send transaction](Bounty_011) | R&D |  1,440 | Approved | |
 | 12  | [Node CLI](Bounty_012) | R&D | 1,120 | Approved | |
-| 13  | [Security Analysis under Bribing Attacker Model](Bounty_013) | R&D | 2,000 | Assigned( @mateleshkavo ) | |
+| 13  | [Security Analysis under Bribing Attacker Model](Bounty_013) | R&D | 2,000 | Assigned([@mateleshkavo](https://github.com/mateleshkavo)) | |
 | 14  | [Quantify Security Gains by Tokenization of PoS](Bounty_014) | R&D | 2,160 | Approved | |
 | 15  | [Create Gas Oracle](Bounty_015) | R&D | 400 | Assigned( @Koroqe ) | |
 
