@@ -1,4 +1,4 @@
-# Plasma Node Implementation
+# Plasma Node
 
 Create a node to operate a plasma chain that can be used for basic transfer transactions.
 
@@ -17,6 +17,7 @@ Create a node to operate a plasma chain that can be used for basic transfer tran
 ## Deliverables:
 - Validator app deployed somewhere.
 - Rest API for validator.
+- Instruction to run the node.
 
 ## Gain for Circle:
 - Foundation of Project Alice laid.
