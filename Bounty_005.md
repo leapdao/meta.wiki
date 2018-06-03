@@ -1,17 +1,16 @@
-# Block Submission
+# Plasma Consensus Rules
 
-Enable block submission in node.
+Extend the node developed in Bounty 1 with Plasma consensus rules Enable block submission in node.
 
 ## Scope:
-- Have a memory pool of transaction.
 - Read time since last block in bridge contract.
 - Assemble all transactions into block, submit hash and store block.
-- Allow block data to be read through node API (API spec separate bounty).
-- No block data sharing needed. assume 1 contract = 1 node.
+- Update validator list according to slot auction events
 
 ## Resources:
 - bridge contract: https://github.com/parsec-labs/plasma-contracts
 - lib implementation: https://github.com/parsec-labs/parsec-lib
+- Tendermint consensus state machine: https://docs.google.com/drawings/d/1vkeKR6kQIlc1A7ru55qUItSwSXiEQUjHBT0YUZLyR6c
 
 ## Deliverables:
 - Unit tests.
