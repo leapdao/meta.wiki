@@ -1,20 +1,24 @@
-# API Spec V1 for Plasma Node
+# JSON RPC Server V1
 
-Design a minimal RESTful API that will allow to operate a node and support project Alice.
+Create JSON RPC server that is compatible with the Ethereum specification.
 
 ## Scope:
-- Node scope suggestion: getInfo, start, stop
-- Block scope suggestion: getblockchaininfo, getbestblock, getblock, getchaintips
-- Mempool scope suggestion: getmempoolinfo, getmempoolentry, getrawmempool
-- and so on for other elements like: Transactions, Mining ...
-- ?copy bcoin as much as possible?
+RPC server 1:
+- net_version
+- eth_blockNumber
+- eth_getBalance
+- eth_sendRawTransaction
+- eth_getBlockByHash
+- eth_getTransactionByHash
+
 
 ## Resources:
-- bcoin API: http://bcoin.io/api-docs/index.html#rpc-calls-mempool
+- Ethereum Spec: https://github.com/ethereum/wiki/wiki/JSON-RPC
 
 ## Deliverables:
+- working RPC API.
 - API docs deployed somewhere.
 
 ## Gain for Circle:
-- Ability to implement CLI.
-- Ability to Project Alice laid.
+- Read blockchain data through web3.
+- Send transactions through web3.
