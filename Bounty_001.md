@@ -1,4 +1,4 @@
-# Plasma Node
+# Parsec Node
 
 Create a node to operate a plasma chain that can be used for basic transfer transactions.
 
@@ -11,11 +11,10 @@ Create a node to operate a plasma chain that can be used for basic transfer tran
 - Withdrawals in PlasmaBridge invalidate UTXO on chain
 
 ## Resources:
-- bridge contract: https://github.com/parsec-labs/plasma-contracts
+- bridge contract: https://github.com/parsec-labs/parsec-contracts
 - lib implementation: https://github.com/parsec-labs/parsec-lib
 
 ## Deliverables:
-- Validator app deployed somewhere.
 - Rest API for validator.
 - Instruction to run the node.
 
