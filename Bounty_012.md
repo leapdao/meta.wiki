@@ -1,4 +1,4 @@
-# JSON RPC Server V1
+# JSON RPC Server V2
 
 Create JSON RPC server that is compatible with the Ethereum specification.
 
