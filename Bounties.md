@@ -10,7 +10,7 @@
 
 | #  | Title                                    | Circle      | Budget (DAI) | Status   | Verifier |
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
-| 1  | [Plasma Node](Bounty_001)    | R&D         | 1,360 | Assigned([@sunify](https://github.com/@sunify))  | @kosta |
+| 1  | [Plasma Node](Bounty_001)    | R&D         | 1,360 | Claimed([@sunify](https://github.com/@sunify))  | @kosta |
 | 2  | [Computation Transactions](Bounty_002)                | R&D         | 0  |  pre-draft   | @sunify |
 | 3  | [Upgradable PSC Token implementation](Bounty_003)    | Comm        | 1,500  |  Claimed ( @mayank )   | @johba |
 | 4  | [New Partnerships](Bounty_004)    | Comm        | 7,700  |  Approved   | @johba |
