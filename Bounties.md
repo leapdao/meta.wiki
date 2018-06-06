@@ -24,7 +24,7 @@
 | 12  | [JSON RPC Server V2](Bounty_012) | R&D | 1,120 | Approved | |
 | 13  | [Security Analysis under Bribing Attacker Model](Bounty_013) | R&D | 2,000 | Assigned([@mateleshkavo](https://github.com/mateleshkavo)) | @johba |
 | 14  | [Quantify Security Gains by Tokenization of PoS](Bounty_014) | R&D | 2,160 | Approved | |
-| 15  | [Create Gas Oracle](Bounty_015) | R&D | 400 | Assigned([@Koroqe](https://github.com/@Koroqe)) | @johba |
+| 15  | [Create Gas Oracle](Bounty_015) | R&D | 400 | Claimed([@Koroqe](https://github.com/@Koroqe)) | @johba |
 | 16  | [Extend JS_VM with proofs](Bounty_016) | R&D | 0 | Draft | @johba |
 | 17  | [Extend SOL_VM with proofs](Bounty_017) | R&D | 0 | Draft | @johba |
 | 18  | [Indexed storage for Blocks and Txns](Bounty_018) | R&D | 0 | Draft | @johba |
