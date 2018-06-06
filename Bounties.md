@@ -18,9 +18,9 @@
 | 6  | [JSON RPC Server V1](Bounty_006)                | R&D    | 960 | Assigned([@troggy](https://github.com/@troggy)) | |
 | 7  | [Complete Primitive Data Structures in Parsec Lib](Bounty_007)  | R&D   | 960 | Claimed([@troggy](https://github.com/@troggy), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
 | 8  | [Plasma exit with priority queue](Bounty_008) | R&D |  1,200 | Assigned([@Koroqe](https://github.com/@Koroqe), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
-| 9  | [Project Alice - List Blocks](Bounty_009) | R&D |  800 | Approved | |
-| 10  | [Project Alice - List Transactions](Bounty_010) | R&D |  800 | Approved | |
-| 11  | [Project Alice - Create, Sign, and send transaction](Bounty_011) | R&D |  1,440 | Approved | |
+| 9  | [Set up Testnet](Bounty_009) | R&D |  800 | Approved | |
+| 10  | [Project Alice - Ethereum Testnet](Bounty_010) | R&D |  1,440 | Approved | |
+| 11  | [Project Alice - Parsec Testnet](Bounty_011) | R&D |  700 | Approved | |
 | 12  | [JSON RPC Server V2](Bounty_012) | R&D | 1,120 | Approved | |
 | 13  | [Security Analysis under Bribing Attacker Model](Bounty_013) | R&D | 2,000 | Assigned([@mateleshkavo](https://github.com/mateleshkavo)) | @johba |
 | 14  | [Quantify Security Gains by Tokenization of PoS](Bounty_014) | R&D | 2,160 | Approved | |
@@ -28,7 +28,6 @@
 | 16  | [Extend JS_VM with proofs](Bounty_016) | R&D | 0 | Draft | @johba |
 | 17  | [Extend SOL_VM with proofs](Bounty_017) | R&D | 0 | Draft | @johba |
 | 18  | [Indexed storage for Blocks and Txns](Bounty_018) | R&D | 0 | Draft | @johba |
-| 19  | [Set up Testnet](Bounty_019) | R&D | 0 | Draft | @johba |
 
 ## Single delivery vs. Pair delivery
 Bounties delivered by a team of [pair programmers](https://en.wikipedia.org/wiki/Pair_programming) are rewarded with a 50% bonus.
