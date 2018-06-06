@@ -1,18 +1,15 @@
-# Project Alice - List Transactions
+# Project Alice - Ethereum testnet
 
-Create a page in the Project Alice webapp that lists all the transactions in one block. Allow to see details for each transaction.
+Implement Project Alice webapp according to mockups. Connect to Ethereum testnet in the backend, and add few hardcoded accounts that are preloaded with testnet Ether.
 
 ## Scope:
-- read block data from node API, and display it.
-- list all transactions that are in one block.
-- create transaction detail page, that shows details of transaction.
-- detail page should support types: coinbase, deposit and transfer.
-- allow to search for tx hash
+- read balance of account from JSON RPC.
+- allow to sign and send transaction using hardcoded account private key.
+- list all transactions that have been sent between accounts
+- no backend or storage needed.
 
 ## Deliverables:
-- code.
-- tests
+- frontend app.
 
 ## Gain for Circle:
-- visibility into plasma chain
-- debugging of plasma chain
+- ready user interface to connect to parsec network later
