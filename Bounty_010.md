@@ -1,4 +1,4 @@
-# Project Alice - Ethereum testnet
+# Project Alice - Basic demo app using Ethereum testnet
 
 Implement Project Alice webapp according to mockups. Connect to Ethereum testnet in the backend, and add few hardcoded accounts that are preloaded with testnet Ether.
 
