@@ -18,7 +18,7 @@
 | 6  | [JSON RPC Server V1](Bounty_006)                | R&D    | 960 | Assigned([@troggy](https://github.com/@troggy)) | |
 | 7  | [Complete Primitive Data Structures in Parsec Lib](Bounty_007)  | R&D   | 960 | Claimed([@troggy](https://github.com/@troggy), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
 | 8  | [Plasma exit with priority queue](Bounty_008) | R&D |  1,200 | Assigned([@Koroqe](https://github.com/@Koroqe), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
-| 9  | [Set up Testnet](Bounty_009) | R&D |  900 | Assigned([@troggy](https://github.com/@troggy), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
+| 9  | [Set up Testnet](Bounty_009) | R&D |  900 | Assigned([@troggy](https://github.com/@troggy), [@sunify](https://github.com/@sunify), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
 | 10  | [Project Alice - Ethereum Testnet](Bounty_010) | R&D |  1,440 | Assigned([@maxkudla](https://github.com/@maxkudla)) | @sunify |
 | 11  | [Project Alice - Parsec Testnet](Bounty_011) | R&D |  700 | Approved | |
 | 12  | [JSON RPC Server V2](Bounty_012) | R&D | 1,120 | Approved | |
