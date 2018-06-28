@@ -20,7 +20,7 @@
 | 8  | [Plasma exit with priority queue](https://github.com/parsec-labs/parsec-contracts/issues/29) | R&D |  1,200 | Assigned([@Koroqe](https://github.com/@Koroqe), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
 | 9  | [Set up Testnet](https://github.com/parsec-labs/parsec-node/issues/12) | R&D |  900 | Assigned([@troggy](https://github.com/@troggy), [@sunify](https://github.com/@sunify), [@johannbarbie](https://github.com/@johannbarbie)) | @sunify |
 | 10  | [Project Alice - Ethereum Testnet](https://github.com/parsec-labs/project-alice/issues/1) | R&D |  1,440 | Assigned([@maxkudla](https://github.com/@maxkudla)) | @sunify |
-| 11  | [Project Alice - Parsec Testnet](Bounty_011) | R&D |  700 | Assigned[@sunify](https://github.com/@sunify) | |
+| 11  | [Project Alice - Parsec Testnet](Bounty_011) | R&D |  700 | Assigned([@sunify](https://github.com/@sunify)) | |
 | 12  | [JSON RPC Server V2](Bounty_012) | R&D | 1,120 | Approved | |
 | 13  | [Security Analysis under Bribing Attacker Model](https://github.com/parsec-labs/parsec-general-circle/issues/15) | R&D | 2,000 | Assigned([@mateleshkavo](https://github.com/mateleshkavo)) | @johba |
 | 14  | [Quantify Security Gains by Tokenization of PoS](https://github.com/parsec-labs/parsec-general-circle/issues/33) | R&D | 2,160 | Approved | |
