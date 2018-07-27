@@ -10,7 +10,6 @@
 
 | #  | Title                                    | Circle      | Budget (DAI) | Status   | Verifier |
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
-| 4  | [New Partnerships](Bounty_004)    | Comm        | 7,700  |  Approved   | @johba |
 | 8  | [Plasma exit with priority queue](https://github.com/parsec-labs/parsec-contracts/issues/29) | R&D |  1,200 | Assigned([@Koroqe](https://github.com/@Koroqe), [@johannbarbie](https://github.com/johannbarbie)) | @sunify |
 | 9  | [Set up Testnet](https://github.com/parsec-labs/parsec-node/issues/12) | R&D |  900 | Assigned([@johannbarbie](https://github.com/johannbarbie), [@sunify](https://github.com/sunify)) | @sunify |
 | 12  | [JSON RPC Server V2](Bounty_012) | R&D | 1,120 | Approved | |
