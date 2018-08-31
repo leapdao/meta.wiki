@@ -1,8 +1,13 @@
+## Want to participate and earn some bounty?
+
+[Read on](https://github.com/parsec-labs/PIPs/blob/master/PIPS/pip-005.md#how-to-earn-money-by-delivering-bounties)
+
 
 ## States for Bounties:
 
 - **Draft** - still being written
-- **Approved** - voted on by escrow council according to [PIP005](https://github.com/parsec-labs/PIPs/blob/master/PIPS/pip-005.md). scope, verifier and budget defined.
+- **In question** - under review for eligibility
+- **Approved** - voted on by escrow council according to [PIP005](https://github.com/parsec-labs/PIPs/blob/master/PIPS/pip-005.md). scope, verifier and budget defined. These are free to grab!
 - **Assigned** - some-one has picked the bounty to work on.
 - **Claimed** - the bounty has been payed out.
 
