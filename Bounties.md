@@ -11,8 +11,8 @@
 | #  | Title                                    | Circle      | Budget (DAI) | Status   | Verifier |
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
 | 12  | [JSON RPC Server V2](Bounty_012) | R&D | 1,120 | Approved | |
-| 13  | [Security Analysis under Bribing Attacker Model](https://github.com/parsec-labs/parsec-general-circle/issues/15) | R&D | 2,000 | Approved  | @johba |
-| 14  | [Quantify Security Gains by Tokenization of PoS](https://github.com/parsec-labs/parsec-general-circle/issues/33) | R&D | 2,160 | Approved | |
+| 13  | [Security Analysis under Bribing Attacker Model](https://github.com/parsec-labs/parsec-general-circle/issues/15) | R&D | 2,000 | In question  | @johba |
+| 14  | [Quantify Security Gains by Tokenization of PoS](https://github.com/parsec-labs/parsec-general-circle/issues/33) | R&D | 2,160 | In question | |
 | 18  | [Tokenized NFT exits](https://github.com/parsec-labs/parsec-contracts/issues/31) | R&D | 960 | Approved | @johba |
 | 19  | [Exit Market Maker](https://github.com/parsec-labs/parsec-contracts/issues/32) | R&D | 720 | Approved | @johba |
 | 20  | [Project Bob - Fast Plasma exits](https://github.com/parsec-labs/project-alice/issues/15) | R&D | 640 | Approved | @sunify |
