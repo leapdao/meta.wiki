@@ -16,7 +16,7 @@
 | #  | Title                                    | Circle      | Budget (DAI) | Status   | Verifier |
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
 | 12  | [JSON RPC Server V2](Bounty_012) | R&D | 1,120 | Approved | |
-| 13  | [State-enabled scripting conditions for Plasma](https://github.com/parsec-labs/parsec-general-circle/issues/15) | R&D | 2,000 | hasan + johann  | @kosta |
+| 13  | [State-enabled scripting conditions for Plasma](https://docs.google.com/document/d/1vStTjqvqZGyiI5AVtpwCIMlHFnzC_4bbixsCfs27-M8) | R&D | 2,000 | hasan + johann  | @kosta |
 | 14  | [Quantify Security Gains by Tokenization of PoS](https://github.com/parsec-labs/parsec-general-circle/issues/33) | R&D | 2,160 | In question | |
 | 18  | [Tokenized NFT exits](https://github.com/parsec-labs/parsec-contracts/issues/31) | R&D | 960 | Approved | @johba |
 | 19  | [Exit Market Maker](https://github.com/parsec-labs/parsec-contracts/issues/32) | R&D | 720 | Approved | @johba |
