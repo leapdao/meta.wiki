@@ -22,8 +22,6 @@
 | 19  | [Exit Market Maker](https://github.com/parsec-labs/parsec-contracts/issues/32) | R&D | 720 | Approved | @johba |
 | 20  | [Project Bob - Fast Plasma exits](https://github.com/parsec-labs/project-alice/issues/15) | R&D | 640 | Approved | @sunify |
 | 21  | [Project Bob - Plasma Deposits](https://github.com/parsec-labs/project-alice/issues/16) | R&D | 400 | Approved | @johba |
-| 24  | [Create On-Chain Executor for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/3) | R&D | | Draft | |
-| 25  | [Add State Hash function for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/4) | R&D | | Draft | |
 
 ## Single delivery vs. Pair delivery
 Bounties delivered by a team of [pair programmers](https://en.wikipedia.org/wiki/Pair_programming) are rewarded with a 50% bonus.
@@ -34,7 +32,8 @@ Bounties delivered by a team of [pair programmers](https://en.wikipedia.org/wiki
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
 | 8  | [Plasma exit with priority queue](https://github.com/parsec-labs/parsec-contracts/issues/29) | R&D |  1,200 | Assigned([@Koroqe](https://github.com/@Koroqe), [@johannbarbie](https://github.com/johannbarbie)) | @sunify |
 | 16  | [PARSEC Block Explorer](https://github.com/parsec-labs/parsec-general-circle/issues/35) | R&D |  800 | Assigned([@eezcjkr](https://github.com/eezcjkr)) | @troggy |
-| 23 | [Create Off-Chain Executor for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/2) | R&D | 5.21Ξ | Assigned([@troggy](https://github.com/troggy)) | @johba |
+| 24  | [Create On-Chain Executor for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/3) | R&D | 7.07Ξ | Assigned([@troggy](https://github.com/troggy)) | @johba|
+| 25  | [Add State Hash function for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/4) | R&D | 2.43Ξ | Assigned([@johba](https://github.com/johannbarbie)) | @troggy |
 
 
 ## List of Completed Bounties:
@@ -53,3 +52,4 @@ Bounties delivered by a team of [pair programmers](https://en.wikipedia.org/wiki
 | 17  | [Project Bob - Multiple tokens](https://github.com/parsec-labs/project-alice/issues/14) | R&D | 480 | Claimed([@MaxKudla](https://github.com/MaxKudla)) | @sunify |
 | 9  | [Set up Testnet](https://github.com/parsec-labs/parsec-node/issues/12) | R&D |  900 | Claimed([@sunify](https://github.com/sunify), [@johannbarbie](https://github.com/johannbarbie)) | @troggy |
 | 22 | [Add gas metering to solEVM](https://github.com/parsec-labs/solevm-truffle/issues/1) | R&D | 3.662Ξ | Claimed([@pinkiebell](https://github.com/pinkiebell)) | @troggy |
+| 23 | [Create Off-Chain Executor for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/2) | R&D | 5.21Ξ | Claimed([@troggy](https://github.com/troggy)) | @johba |
