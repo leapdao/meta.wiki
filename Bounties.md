@@ -31,7 +31,6 @@ Bounties delivered by a team of [pair programmers](https://en.wikipedia.org/wiki
 | -- | ---------------------------------------- | ----------- | ----------- | -------- | --- |
 | 8  | [Plasma exit with priority queue](https://github.com/parsec-labs/parsec-contracts/issues/29) | R&D |  1,200 | Assigned([@Koroqe](https://github.com/@Koroqe), [@johannbarbie](https://github.com/johannbarbie)) | @sunify |
 | 16  | [PARSEC Block Explorer](https://github.com/parsec-labs/parsec-general-circle/issues/35) | R&D |  800 | Assigned([@eezcjkr](https://github.com/eezcjkr)) | @troggy |
-| 24  | [Create On-Chain Executor for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/3) | R&D | 7.07Ξ | Assigned([@troggy](https://github.com/troggy)) | @johba|
 | 25  | [Add State Hash function for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/4) | R&D | 2.43Ξ | Assigned([@johba](https://github.com/johannbarbie)) | @troggy |
 | 13  | [State-enabled scripting conditions for Plasma](https://docs.google.com/document/d/1vStTjqvqZGyiI5AVtpwCIMlHFnzC_4bbixsCfs27-M8) | R&D | 2,000 | hasan + johann  | @kosta |
 
@@ -53,3 +52,4 @@ Bounties delivered by a team of [pair programmers](https://en.wikipedia.org/wiki
 | 9  | [Set up Testnet](https://github.com/parsec-labs/parsec-node/issues/12) | R&D |  900 | Claimed([@sunify](https://github.com/sunify), [@johannbarbie](https://github.com/johannbarbie)) | @troggy |
 | 22 | [Add gas metering to solEVM](https://github.com/parsec-labs/solevm-truffle/issues/1) | R&D | 3.662Ξ | Claimed([@pinkiebell](https://github.com/pinkiebell)) | @troggy |
 | 23 | [Create Off-Chain Executor for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/2) | R&D | 5.21Ξ | Claimed([@troggy](https://github.com/troggy)) | @johba |
+| 24  | [Create On-Chain Executor for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/3) | R&D | 7.07Ξ | Claimed([@troggy](https://github.com/troggy)) | @johba|
