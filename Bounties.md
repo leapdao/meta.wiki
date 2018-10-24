@@ -30,7 +30,7 @@ Bounties delivered by a team of [pair programmers](https://en.wikipedia.org/wiki
 | 13  | [State-enabled scripting conditions for Plasma](https://docs.google.com/document/d/1vStTjqvqZGyiI5AVtpwCIMlHFnzC_4bbixsCfs27-M8) | R&D | 2,000 | hasan + johann  | @kosta |
 | 16  | [PARSEC Block Explorer](https://github.com/parsec-labs/parsec-general-circle/issues/35) | R&D |  800 | Assigned([@eezcjkr](https://github.com/eezcjkr)) | @troggy |
 | 25  | [Add State Hash function for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/4) | R&D | 2.43Ξ | Assigned([@johba](https://github.com/johannbarbie)) | @troggy |
-| 19  | [Exit Market Maker](https://github.com/parsec-labs/parsec-contracts/issues/32) | R&D | 720 | Approved  | @johba |
+| 19  | [Exit Market Maker](https://github.com/parsec-labs/parsec-contracts/issues/32) | R&D | 720 | Assigned([@eezcjkr](https://github.com/eezcjkr))  | @johba |
 
 
 ## List of Completed Bounties:
@@ -48,7 +48,7 @@ Bounties delivered by a team of [pair programmers](https://en.wikipedia.org/wiki
 | 11  | [Project Alice - Parsec Testnet](Bounty_011) | R&D |  700 | Claimed([@sunify](https://github.com/@sunify)) | @troggy |
 | 15  | [Create Gas Oracle](Bounty_015) | R&D | 400 | Claimed([@Koroqe](https://github.com/@Koroqe)) | @johba |
 | 17  | [Project Bob - Multiple tokens](https://github.com/parsec-labs/project-alice/issues/14) | R&D | 480 | Claimed([@MaxKudla](https://github.com/MaxKudla)) | @sunify |
-| 18  | [Tokenized NFT exits](https://github.com/parsec-labs/parsec-contracts/issues/31) | R&D | 960 | Completed([@eezcjkr](https://github.com/eezcjkr)) | @johba |
+| 18  | [Tokenized NFT exits](https://github.com/parsec-labs/parsec-contracts/issues/31) | R&D | 960 | Claimed([@eezcjkr](https://github.com/eezcjkr)) | @johba |
 | 22 | [Add gas metering to solEVM](https://github.com/parsec-labs/solevm-truffle/issues/1) | R&D | 3.662Ξ | Claimed([@pinkiebell](https://github.com/pinkiebell)) | @troggy |
 | 23 | [Create Off-Chain Executor for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/2) | R&D | 5.21Ξ | Claimed([@troggy](https://github.com/troggy)) | @johba |
 | 24  | [Create On-Chain Executor for solEVM](https://github.com/parsec-labs/solevm-truffle/issues/3) | R&D | 7.07Ξ | Claimed([@troggy](https://github.com/troggy)) | @johba|
