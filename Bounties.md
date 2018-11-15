@@ -18,6 +18,10 @@
 | 12  | [JSON RPC Server V2](Bounty_012) | R&D | 1,120 | Approved | |
 | 20  | [Project Bob - Fast Plasma exits](https://github.com/parsec-labs/project-alice/issues/15) | R&D | 640 | Approved | @sunify |
 | 21  | [Project Bob - Plasma Deposits](https://github.com/parsec-labs/project-alice/issues/16) | R&D | 400 | Approved | @johba |
+| 26  | [Upgradeable Bridge Contracts](https://github.com/leapdao/leap-contracts/issues/66) | General | 1440 | Approved | @jan |
+| 27  | [Refactor LeapBridge into Bridge and Operator](https://github.com/leapdao/leap-contracts/issues/65) | General | 1530 | Approved | @evgeni |
+| 28  | [Pull Tendermint Upstream](https://github.com/leapdao/leap-node/issues/85) | General | 360 | Approved | @johba |
+| 29  | [Run testnet with tendermint and split contracts](https://github.com/leapdao/leap-node/issues/90) | General | 945 | Approved | @sunify |
 
 ## Single delivery vs. Pair delivery
 Bounties delivered by a team of [pair programmers](https://en.wikipedia.org/wiki/Pair_programming) are rewarded with a 50% bonus.
