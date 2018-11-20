@@ -1,1 +1,0 @@
-See https://github.com/parsec-labs/parsec-general-circle/issues/33
