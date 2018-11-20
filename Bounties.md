@@ -18,8 +18,8 @@
 | 12  | [JSON RPC Server V2](Bounty_012) | R&D | 1,120 | Approved | |
 | 20  | [Project Bob - Fast Plasma exits](https://github.com/parsec-labs/project-alice/issues/15) | R&D | 640 | In question | |
 | 21  | [Project Bob - Plasma Deposits](https://github.com/parsec-labs/project-alice/issues/16) | R&D | 400 | In question | |
-| 26  | [Upgradeable Bridge Contracts](https://github.com/leapdao/leap-contracts/issues/66) | General | 1440 | Approved | @jan |
-| 27  | [Refactor LeapBridge into Bridge and Operator](https://github.com/leapdao/leap-contracts/issues/65) | General | 1530 | Approved | @evgeni |
+| 26  | [Upgradeable Bridge Contracts](https://github.com/leapdao/leap-contracts/issues/66) | General | 1440 | Assigned(@jan) | @evgeni |
+| 27  | [Refactor LeapBridge into Bridge and Operator](https://github.com/leapdao/leap-contracts/issues/65) | General | 1530 | Assigned(@evgeni) | @jan |
 | 28  | [Pull Tendermint Upstream](https://github.com/leapdao/leap-node/issues/85) | General | 360 | Assigned (@sunify) | @johba |
 | 29  | [Run testnet with tendermint and split contracts](https://github.com/leapdao/leap-node/issues/90) | General | 945 | Approved | @sunify |
 | 30  | [Create a stepper implementation in JS](https://github.com/leapdao/solEVM-enforcer/issues/21) | R&D | 2880 | Approved | @kosta |
