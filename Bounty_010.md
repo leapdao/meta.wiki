@@ -1,1 +1,0 @@
-See https://github.com/parsec-labs/project-alice/issues/1
