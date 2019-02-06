@@ -14,6 +14,7 @@ sudo systemctl daemon-reload && sudo service leap-node restart
 
 ## Set up filebeat
 
+```
 wget https://raw.githubusercontent.com/logzio/public-certificates/master/COMODORSADomainValidationSecureServerCA.crt
 sudo mkdir -p /etc/pki/tls/certs
 sudo mv COMODORSADomainValidationSecureServerCA.crt /etc/pki/tls/certs/
@@ -22,9 +23,11 @@ sudo dpkg -i filebeat-6.6.0-amd64.deb
 sudo nano /etc/filebeat/filebeat.yml
 ... paste filebeat config from logz.io. MAke sure it points to /home/ubuntu/logs/leap-node.log
 sudo service filebeat restart
+```
 
 ## Set up logrotate
 
+```
 sudo echo "
 /home/ubuntu/logs/leap-node.log {
   rotate 7
@@ -32,3 +35,4 @@ sudo echo "
   compress
 }
 " | sudo tee /etc/logrotate.d/leap-node > /dev/null
+```
