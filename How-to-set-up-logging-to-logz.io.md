@@ -8,7 +8,7 @@ Example for leap-node running via systemd. Could be applied to any process
 mkdir ~/logs
 sudo nano /etc/systemd/system/leap-node.service
 ... set up to redirect output to /home/ubuntu/logs/leap-node.log. 
-E.g. set to `/bin/sh -c 'exec /usr/local/bin/leap-node --p2pPort=46691 --rpcaddr=0.0.0.0 --rpcport=8645 --wsaddr=0.0.0.0 --wsport=8646 --config=http://node2.testnet.leapdao.org:8645 >/home/ubuntu/logs/leap-node.log >&1'`
+E.g. set to `/bin/sh -c 'exec /usr/local/bin/leap-node --p2pPort=46691 --rpcaddr=0.0.0.0 --rpcport=8645 --wsaddr=0.0.0.0 --wsport=8646 --config=http://node2.testnet.leapdao.org:8645 >>/home/ubuntu/logs/leap-node.log 2>&1'`
 sudo systemctl daemon-reload && sudo service leap-node restart
 ```
 
