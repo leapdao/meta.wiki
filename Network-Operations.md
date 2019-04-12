@@ -30,3 +30,7 @@ b) run updated node so that priv_validator structure is updated, stop the node, 
 
 _TODO_
 
+## How to add new validator (PoA)
+
+_TODO: checklist for new validator, generate validator key with some ETH, call setSlot via governance_
+
