@@ -1,4 +1,8 @@
 
+## Setting up AWS Load Balancer for JSON RPC nodes
+
+_TODO_
+
 ## How to setup the network for 0-downtime upgrades
 
 https://github.com/leapdao/leap-node/issues/185#issuecomment-468921734
