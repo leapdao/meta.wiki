@@ -1,4 +1,10 @@
 
+## How to setup the network for 0-downtime upgrades
+
+https://github.com/leapdao/leap-node/issues/185#issuecomment-468921734
+
+_TODO: add image with network topology (load balancer for sentinels, two validators in intranet etc)_
+
 ## How to migrate validator to the new network
 
 if you start a validator for a new network keeping the old validator key, be sure to remove old validator state. In older tendermint version the state is kept in priv_validator.json file along with the key you want to preserve.
