@@ -1,3 +1,6 @@
+## Checklist for a new network
+
+_TODO: validator, sentinel, failover nodes (0downtime), load balancers with HTTPS/WSS, generate genesis, create network config, create peer list in the config_
 
 ## Setting up the (virtual) machine to run the leap-node
 
@@ -23,4 +26,7 @@ if you start a new network and upgrade to newer tendermint at the same time, the
 a) use the 1 option before you run the upgrade leap-node for the first time.
 b) run updated node so that priv_validator structure is updated, stop the node, run it with `--fresh`, then start normally
 
+## How to check the validator is submitting periods
+
+_TODO_
 
