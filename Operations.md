@@ -1,4 +1,8 @@
 
+## Setting up the (virtual) machine to run the leap-node
+
+_TODO: leap-node, logging, systemd service, firewall/security groups_
+
 ## Setting up AWS Load Balancer for JSON RPC nodes
 
 _TODO_
