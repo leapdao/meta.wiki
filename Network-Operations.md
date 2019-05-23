@@ -18,6 +18,20 @@ _TODO: add image with network topology (load balancer for sentinels, two validat
 
 ## How to migrate validator to the new network
 
+### Without tendermint upgrade
+
+Drop node data (⚠️!) and copy validator keys to the new network folder (in this example from eta to theta, replace with your targets):
+```
+DEBUG=tendermint,leap-node* leap-node --config leap-testnet.json --fresh
+cp ~/.lotion/networks/leap-testnet-eta-955601066/.priv ~/.lotion/networks/leap-testnet-theta-218508104/
+mkdir ~/.lotion/networks/leap-testnet-theta-218508104/config
+cp ~/.lotion/networks/leap-testnet-eta-955601066/config/priv_validator_key.json ~/.lotion/networks/leap-testnet-theta-218508104/config/
+cp ~/.lotion/networks/leap-testnet-eta-955601066/config/node_key.json ~/.lotion/networks/leap-testnet-theta-218508104/config/
+DEBUG=tendermint,leap-node* leap-node --config leap-testnet.json --fresh
+```
+
+# With tendermint upgrade
+
 if you start a validator for a new network keeping the old validator key, be sure to remove old validator state. In older tendermint version the state is kept in priv_validator.json file along with the key you want to preserve.
 1. For older tendermint — edit priv_validator_key.json
 2. For new tendermint — just run the node with `--fresh` key (it will reset the state which is in a separate file from now on)
