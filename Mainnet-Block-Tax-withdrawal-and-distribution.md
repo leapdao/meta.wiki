@@ -342,7 +342,7 @@ Calculation is semi-automated in the [Reputation tab of the LEAP Treasury](https
 
 ## Distribute tax
 
-There is a handy [ERC20PaymentSplitter)(https://github.com/leapdao/leap-contracts/blob/master/contracts/misc/ERC20PaymentSplitter.sol) contract deployed for Escrow Multisig.
+There is a handy [ERC20PaymentSplitter](https://github.com/leapdao/leap-contracts/blob/master/contracts/misc/ERC20PaymentSplitter.sol) contract deployed for Escrow Multisig.
 
 Address: 0xC072b9E095A8Ae1306199A6d85857c98E0761Cfc
 <details><summary>ABI</summary>
