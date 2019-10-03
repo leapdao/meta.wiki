@@ -12,7 +12,7 @@ PROVIDER_URL=<root network provider URL e.g. Infura> \
 node scripts/claimRewards.js
 ```
 
-Take `SWAP_ADDR` and `OP_CONTRACT_ADDR` from [the mainnet config](https://github.com/leapdao/leap-contracts/releases/tag/v1.1.0-mainnet-v2)
+Take `SWAP_ADDR` and `OP_CONTRACT_ADDR` from [the mainnet config](https://github.com/leapdao/leap-contracts/releases/tag/v1.1.0-mainnet-v2).
 Use the height of the previous claim to deduce `FROM_HEIGHT`. See Reputation tab of [LEAP Treasury sheet](https://docs.google.com/spreadsheets/d/1SvvfFPNFXntJTOWhHn_-Qj-11IM3qUWosjn6w5aXMlo/edit#gid=2110541589) to get the last claim height.
 
 You may need to adjust gas price in the script according to current network conditions.
