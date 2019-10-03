@@ -1,6 +1,6 @@
 ## Withdraw tax from the SwapRegistry contract
 
-Use claimRewards script like this:
+Use [claimRewards script](https://github.com/leapdao/leap-guardian/blob/master/scripts/claimRewards.js) like this:
 
 ```sh
 SWAP_ADDR=<SwapRegistry contract address> \
