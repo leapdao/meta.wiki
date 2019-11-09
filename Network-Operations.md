@@ -4,16 +4,6 @@ _TODO: validator, sentinel, failover nodes (0downtime), load balancers with HTTP
 
 ## Setting up the (virtual) machine to run the leap-node
 
-## (optional) prepare blank machine / VPS
-
-Required:
-
-- git
-- yarn
-- node.js
-
-Quick setup for blank Ubuntu/Debian:
-
 ```sh
 # Update instance
 sudo apt-get -y update
