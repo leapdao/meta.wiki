@@ -121,9 +121,9 @@ Of course we have a wonderfully written WIP Documentation:
 https://docs.leapdao.org/
 
 ### Here are some important links related to the Leap Network:
-[Token Economics - Proof of Stake](https://drive.google.com/open?id=1f4mX6Ui0YYAy2zfiPoLvKS8Owo9Ps8eGLMwHrqpu6zs) 
-[Leap transaction types](https://docs.google.com/drawings/d/1EL-Q8af_dS0N7zRSfa2EUdH9c0YCrxgOgsG7-bEzgQ4/edit) 
-[cDance at Exit Party](https://docs.google.com/drawings/d/1jihqFmOYG46ph6cR9HR3j9WcBdRM9NNM-RTbRFu4GC4/edit) 
+[Token Economics - Proof of Stake](https://drive.google.com/open?id=1f4mX6Ui0YYAy2zfiPoLvKS8Owo9Ps8eGLMwHrqpu6zs)   
+[Leap transaction types](https://docs.google.com/drawings/d/1EL-Q8af_dS0N7zRSfa2EUdH9c0YCrxgOgsG7-bEzgQ4/edit)  
+[cDance at Exit Party](https://docs.google.com/drawings/d/1jihqFmOYG46ph6cR9HR3j9WcBdRM9NNM-RTbRFu4GC4/edit)  
 [Plasma Leap - a state-enabled computing model](https://docs.google.com/document/d/1vStTjqvqZGyiI5AVtpwCIMlHFnzC_4bbixsCfs27-M8/edit#heading=h.krdzwa9n8mii) 
 
 **Block Explorer**
