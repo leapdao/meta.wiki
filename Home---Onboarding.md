@@ -59,8 +59,20 @@ If bounty has no progress for 4 days, then anyone can challenge the bounty. Once
 ### Work on bounties
 You can take every unaside bounty and start working on it. Just choose one either from this list: https://leapdao.org/earn/ or take a look through the github repositories (https://github.com/leapdao), you find there all bounties in the issues. 
 
+**When you're job is done use the following form to request a review by someone in the slack channel:**
+
+> :einsame_insel: :augen: requesting review for **insert your title here** 
+> issue:  
+> PR:  
+> @hier reviewer share: 
+
+**example**
+![Review Example](https://github.com/leapdao/meta/blob/master/LeapIMG/Bildschirmfoto%202019-11-21%20um%2014.38.29.png?raw=true)
+
 ### Payout
-All bounty payouts happens in DAI and a submitted by the Keybearer of the relevant circle. To request a payout you have to ask inside of the circles slack channel. To make it easy for you, just use the following example: 
+All bounty payouts happens in DAI and a submitted by the Keybearer of the relevant circle. To request a payout you have to ask inside of the circles slack channel. 
+
+**To make it easy for you, just use the following example:** 
 
 > :desert_island: :moneybag: requesting payout for *[ put title herer ]* 
 > Issue:  
