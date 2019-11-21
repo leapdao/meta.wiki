@@ -1,27 +1,26 @@
 # About Leap DAO
-LeapDAO is a [Decentralized Autonomous Organisation](https://build.colony.io/t/how-we-integrated-colony-reputation-with-holacracy/286), creating the Leap Network, a scalable second layer solution for the Ethereum Blockchain. The holacratic DAO has over 20 active members world wide developing and maintaining the Network. It's mission is to enable scalable Dapps to operate securely on layer-2 of Ethereum as well as widening the scope of possible Dapps in the Ethereum ecosystem. We’re happy that you’re joined our thriving community working towards a united goal. In this wiki, you will find everything you need to get started! We can’t wait to see your contribution and the impact you will make.
+LeapDAO is a [Decentralized Autonomous Organisation](https://build.colony.io/t/how-we-integrated-colony-reputation-with-holacracy/286) creating the Leap Network, a scalable second layer solution for the Ethereum Blockchain. The holacratic DAO has over 20 active members world-wide developing and maintaining the network. It's mission is to enable scalable Dapps to operate securely on layer-2 of Ethereum as well as widening the scope of possible Dapps in the Ethereum ecosystem. We’re happy that you’re joining our thriving community working towards a united goal. This wiki will get you started! We can’t wait to see your contribution and your impact in the network.
 
 
-# How the DAO is organized? 
-The community around LeapDAO works as a holacracy managed Organisation. Holacracy is a new form of Organisation without any Hierarchy. Basically every member has the chance to fulfill a role in a specific circle or in the general government. The special thing in the LeapDAO holacracy is that these roles are only for the purpose of LeapDAO, when you just want to earn du to contribution as a developer and work on bounties you don't have to fulfill a role. However, if you’re interested to fulfill any role or you have more questions about holacracy, feel free to ask in the #random slack Channel or the current DEV Link. You can find all open roles here: https://leapdao.org/earn/
+# How is the DAO organized? 
+The community around LeapDAO works as a Holacracy. Holacracy is a new form of organisation without hierarchical structures. Every member has the chance to fulfil a certain role inside specific circles or in the general organisation. You don't need to have a role to contribute as a developer or hunt bounties in LeapDAO. However, if you’re interested in obtaining a role check out open roles [here](https://leapdao.org/earn/). If you have questions about Holacracy feel free to ask in the #random [Slack channel](join.leapdao.org) or the current DEV Link.
 
 ![LeapDAO](https://github.com/leapdao/meta/blob/master/LeapIMG/Bildschirmfoto%202019-11-21%20um%2011.36.37.png?raw=true)
 
 
 # Leap Network 
-Scalability is achieved through the hashing of up to 4000 transactions in one block with a block time of 2 - 4 seconds on the Plasma chain. Then 32 Plasma-blocks get "anchored" on the Ethereum network every 1 - 2 min as Periods. The compression of many transactions into a single hash which gets submitted to the root chain enables the described scalability.
+Our scalability is achieved through the hashing of up to 4000 transactions in one block with a block time of 2 - 4 seconds on the Plasma chain. A total of 32 Plasma-blocks get "anchored" on the Ethereum network every 1 - 2 min as Periods. The compression of many transactions into a single hash which then gets submitted to the root chain enables high scalability with high Ethereum security.
 
 ![Plasma ](https://github.com/leapdao/meta/blob/master/LeapIMG/Bildschirmfoto%202019-11-21%20um%2014.11.57.png?raw=true)
 
-We have a short presentation about Leap plasma to give you a visualisation about how the Leap Network works:
-https://docs.google.com/presentation/d/e/2PACX-1vTPVSiGpr6uwQzm4Tt3VwNFG0iQskEM3LeoI64xMamlRWrXWGyF6X-P2derTcQcUw3liSyOEReWQbtr/pub?start=false&loop=false&delayms=5000&slide=id.g757ae00315_0_0
+You can find a short presentation about Leap Plasma and many visualisations about how the Leap Network works [here](https://docs.google.com/presentation/d/e/2PACX-1vTPVSiGpr6uwQzm4Tt3VwNFG0iQskEM3LeoI64xMamlRWrXWGyF6X-P2derTcQcUw3liSyOEReWQbtr/pub?start=false&loop=false&delayms=5000&slide=id.g757ae00315_0_0).
 
 
 # Contribution
-It's very easy to contribute at LeapDAO, as you read above there are many ways to be involved in the Project and earn money. Either you fulfill a Holacracy role or you support the development and growth over bounties
+It's very easy to contribute to LeapDAO. You can either fulfil a Holacracy role or support the development and growth by delivering bounties.
 
 ### Bounties
-LeapDAO creates for tasks that have to be done bounties which are sized with an amount of DAI. All bounties have sizes like cloths:
+The people at LeapDAO create tasks by defining bounties. These bounties are sized in 5 levels. Each level represents a certain time spent on a task:
 
 **XS** - 200 DAI  
 **S** - 350 DAI  
@@ -29,35 +28,35 @@ LeapDAO creates for tasks that have to be done bounties which are sized with an 
 **L** - 900 DAI  
 **XL** - 1400 DAI 
 
-Every bounty has the same structure to be easy understandable when it comes to the scope and deliverables for the bounty. As you see in the example picture below you find a short on or two sentence introduction to the bounty. Followed by a list with the scope of the bounty. This is where you find a definition what you have to do. After that there comes a explanation or a list of the deliverables, this is what you have to achieve and to deliver to the project. mostly it is a pull request but it could also be a google doc or something else which hasn't to do with development. To communicate why the bounty is important for the project there is a gain for the project section, which defines why this task is important and has to be done.
+Every bounty has the same structure to ensure validity and understandability. As you see in the example picture below you, start with a short one or two sentence introduction of the bounty. Followed by the bounty scope. This clearly defines your work. After that, a list of the deliverables. Here you have list of items or functions that need to be achieved and delivered to the project. Most of the time it is a pull request but it could also be a google doc or something else. Lastly you need to communicate the gain and importance of the project inside the ecosystem.
 
-In the end you find an overview of all roles, this is a definition of all participants of the bounty and how much every role gets. 
+At the end you find an overview of all the participants and their roles. Every role needs to have an assigned percentage share of the total bounty value.
 
-**The gardner** is the one who creates the bounty and takes care of it. That means he pushes the development and finds a worker as well as a reviewer. He also has to make sure the bounty doesn’t get stalled and also requests the payout for it in the slack channel after the work and the review is done. 
+**The gardener** is the one who creates the bounty and takes care of it. That means he pushes the development and finds a worker as well as a reviewer. He also has to make sure the bounty doesn’t get stalled and also requests the payout for it in the Slack channel after the work and the review is done. 
 
-**The worker** is the one who works on the scope of the bounty and hast to successfully submit all deliverables. He gets assigned by the gardner either because wanted to work on it or the gardener asked him. It is also possible to be the gardener and the worker. When the bounty gets delivered the worker or the gardner ask in slack for a review.
+**The worker** is the one who works on the scope of the bounty and has to successfully submit all deliverables. He gets assigned by the gardener either because the worker wanted to work on it or the gardener asked him. When the bounty gets delivered the worker or the gardener asks for a review in Slack. It is also possible to be the gardener and the worker.
 
-**The reviewer** is the one who takes a look over the deliverables of the worker. Mostly it is a code review of a pull request but it might also be any non development review. When the reviewer approves the deliverables he or the gardener can request a payout.
+**The reviewer** is the one who takes a look over the deliverables. Most of the time it is a code review of a pull request but it might also be a non-development review. When the reviewer approves the deliverables he or the gardener can request a payout in Slack.
 
 ![Bountys](https://github.com/leapdao/meta/blob/master/LeapIMG/Bildschirmfoto%202019-11-21%20um%2011.51.28.png?raw=true)
 
 
 ### How to create a new bounty?
-Every member of LeapDAO can create and work on bounties. This makes it possible to start the productive work pretty fast. 
+Every member of LeapDAO can create and work on bounties. This makes it possible to start pretty fast. 
 
-1. Create an issue with bounty description and bounty and draft tags in an appropriate repository. If the bounty spans across multiple repositories, consider splitting it in a smaller per-repo bounties if possible. The bounty definition should be SMART (Specific, Measurable, Achievable, Relevant, Time bound)
+1. Create an issue with a bounty description and draft tags in an appropriate repository. If the bounty spans across multiple repositories, consider splitting it in a smaller per-repo bounties if possible. The bounty definition should be SMART (Specific, Measurable, Achievable, Relevant, Time bound)
 2. Submit proposal via the bounty form: http://bounty.leapdao.org/viewform
 3. Add the bounty to the bounties board: https://github.com/orgs/leapdao/projects/6
-4. If no objections for 2 days, the bounty is considered approved
+4. If there are no objections for 2 days, the bounty is considered approved.
 
 ### Pair programming
 If 2 people claim the bounty together, the payout increases by 1.5x.
 
 ### Bounty Challenge
-If bounty has no progress for 4 days, then anyone can challenge the bounty. Once the bounty is challenged, the worker has 3 more days to deliver some progress on the bounty (gardener can make exception and extend period to 5 days 1x, unless gardener is also working). If worker fails to make progress within period, the bounty is up for grabs by anyone.
+If bounty has no progress for 4 days, then anyone can challenge the bounty. Once the bounty is challenged, the worker has 3 more days to deliver some progress on the bounty (gardener can make exception and extend period to 5 days 1x, unless gardener is also worker). If worker fails to make progress within period, the bounty is up for grabs by anyone.
 
 ### Work on bounties
-You can take every unaside bounty and start working on it. Just choose one either from this list: https://leapdao.org/earn/ or take a look through the github repositories (https://github.com/leapdao), you find there all bounties in the issues. 
+You can take every unassigned bounty and start working on it. Just choose one either from this list: https://leapdao.org/earn/ or take a look through the github repositories (https://github.com/leapdao).
 
 **When you're job is done use the following form to request a review by someone in the slack channel:**
 
@@ -70,7 +69,7 @@ You can take every unaside bounty and start working on it. Just choose one eithe
 ![Review Example](https://github.com/leapdao/meta/blob/master/LeapIMG/Bildschirmfoto%202019-11-21%20um%2014.38.29.png?raw=true)
 
 ### Payout
-All bounty payouts happens in DAI and a submitted by the Keybearer of the relevant circle. To request a payout you have to ask inside of the circles slack channel. 
+All bounty payouts happen in DAI and are initialised by the multisig keybearer of the relevant circle. To request a payout you have to ask inside the circles Slack channels. 
 
 **To make it easy for you, just use the following example:** 
 
@@ -88,38 +87,37 @@ All bounty payouts happens in DAI and a submitted by the Keybearer of the releva
 Slack channel for all the memes, fun and virtual office mobbing 
 
 **#20d_for_development**
-This is the most important channel for you as developer. Here is all the talk about development at and on the Leap Network.
+This is the most important channel for you as a developer. Here you find all the talk about development at and on the Leap Network.
 
 **#00_leap_dao**
-An overall channel for the general stuff about LeapDAO. Also you will find here invitations to calls of the general cericle.
+An overall channel for the general stuff about LeapDAO. You will find here invitations to calls of the general circle.
 
 **#01_escorow_council**
-Join this channel to see all new non dev related bounties as well as a weekly financial report of LeapDAO
+Join this channel to see all new non-dev related bounties as well as a weekly financial reports of LeapDAO
 
 **#05_communications**
-Any Ideas about Marketing and Communication, funny memes for twitter or grate stories you wanna share ? This is the place for you, here happens all talks about the communication of LeapDAO.
+You'll find ideas about marketing and communications, funny memes for twitter or great stories to share with. This is the place for you, here happens all talks about the communication of LeapDAO.
 
 **#07_social_content**
-If you have Ideas for social content or want to contribute to the LeapDAO social Media channels join the social content slack channel
+If you have ideas for social content or want to contribute to the LeapDAO social media channels join this Slack channel.
 
 **#ecosystem-development**
-In this channel you will find all chats and discussions about the LeapDAO ecosystem. This is also the right channel for payout request when you worked on bounties for the ecosystem circle
+In this channel you will find all chats and discussions about the LeapDAO ecosystem. This is also the right channel for payout requests when you worked on bounties for the ecosystem circle.
 
 **#validators**
-You’re running a validator or planning to do so ? Then you should join the validator channel to have stay up to date about all latest news, updates or messages related to Leap Network Validators
+You’re running a validator or planning to do so? Then you should join the validator channel to stay up to date about all the latest news, updates or messages.
 
-
-# LeapDAO Kalender
-Do not miss any important Leap DAO event or call! We have a public google calendar that you can add to yours: 
+# LeapDAO Calendar
+Do not miss any important LeapDAO event or tactical/governance call. We have a public Google calendar that you can add: 
 https://calendar.google.com/calendar/embed?src=82dj0is744rq5gt2p2n2f569qk%40group.calendar.google.com&ctz=Europe%2FBerlin
 
 
 # Smileys and Memes
-Be aware, our community has an excessive use of smileys and memes! If you want to contribute there, we recommend the following meme generator → https://imgflip.com/memegenerator
+Be aware, our community uses smileys and memes! If you want to contribute, we recommend the following meme generator → https://imgflip.com/memegenerator
 
 
 # LeapDAO Docs
-Of course we have a wonderfully written WIP Documentations:
+Of course we have a wonderfully written WIP Documentation:
 https://docs.leapdao.org/
 
 ### Here are some important links related to the Leap Network:
