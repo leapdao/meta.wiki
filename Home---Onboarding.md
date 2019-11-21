@@ -61,8 +61,8 @@ You can take every unaside bounty and start working on it. Just choose one eithe
 
 **When you're job is done use the following form to request a review by someone in the slack channel:**
 
-> :einsame_insel: :augen: requesting review for **insert your title here** 
-> issue:  
+> :einsame_insel: :augen: requesting review for **insert your title here**  
+> issue:   
 > PR:  
 > @hier reviewer share: 
 
