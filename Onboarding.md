@@ -120,6 +120,11 @@ Be aware, our community uses smileys and memes! If you want to contribute, we re
 Of course we have a wonderfully written WIP Documentation:
 https://docs.leapdao.org/
 
+
+# Code of Conduct
+We're one community and working towards the same goal, pleas have a look in our code of conduct:
+https://github.com/leapdao/meta/wiki/Code-of-Conduct-for-peeps
+
 ### Here are some important links related to the Leap Network:
 [Token Economics - Proof of Stake](https://drive.google.com/open?id=1f4mX6Ui0YYAy2zfiPoLvKS8Owo9Ps8eGLMwHrqpu6zs)   
 [Leap transaction types](https://docs.google.com/drawings/d/1EL-Q8af_dS0N7zRSfa2EUdH9c0YCrxgOgsG7-bEzgQ4/edit)  
